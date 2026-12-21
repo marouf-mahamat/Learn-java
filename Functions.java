@@ -11,4 +11,11 @@ public class Functions {
     // System.out.println(“Une fonction en Java a été exécutée”);
     // } 
     
+    public static void decompte(final int valeur) {
+        if(valeur >= 0) {
+            System.out.println(valeur);
+            decompte(valeur-1);
+        }
+      
+    }
 }
